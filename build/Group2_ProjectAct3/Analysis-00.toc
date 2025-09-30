@@ -1,0 +1,4122 @@
+(['C:\\Users\\Neil Angelo\\OneDrive\\Documents\\UST\\4TH YEAR\\University of '
+  'Santo Tomas 1ST SEM SY 2024-2025\\IT 26210\\Activities\\Project Activity '
+  '3\\Group2_ProjectAct3.py'],
+ ['C:\\Users\\Neil Angelo\\OneDrive\\Documents\\UST\\4TH YEAR\\University of '
+  'Santo Tomas 1ST SEM SY 2024-2025\\IT 26210\\Activities\\Project Activity 3'],
+ [],
+ [('C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks',
+   -1000),
+  ('C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib',
+   -1000)],
+ {},
+ [],
+ [],
+ False,
+ {},
+ 0,
+ [],
+ [],
+ '3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit '
+ '(AMD64)]',
+ [('pyi_rth_inspect',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth_pkgutil',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
+   'PYSOURCE'),
+  ('Group2_ProjectAct3',
+   'C:\\Users\\Neil Angelo\\OneDrive\\Documents\\UST\\4TH YEAR\\University of '
+   'Santo Tomas 1ST SEM SY 2024-2025\\IT 26210\\Activities\\Project Activity '
+   '3\\Group2_ProjectAct3.py',
+   'PYSOURCE')],
+ [('pkgutil',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pkgutil.py',
+   'PYMODULE'),
+  ('zipimport',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\zipimport.py',
+   'PYMODULE'),
+  ('struct',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\struct.py',
+   'PYMODULE'),
+  ('importlib.readers',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\readers.py',
+   'PYMODULE'),
+  ('importlib.resources.readers',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\readers.py',
+   'PYMODULE'),
+  ('importlib.resources._itertools',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\_itertools.py',
+   'PYMODULE'),
+  ('importlib.resources.abc',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\abc.py',
+   'PYMODULE'),
+  ('typing',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\typing.py',
+   'PYMODULE'),
+  ('importlib.resources',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\__init__.py',
+   'PYMODULE'),
+  ('importlib.resources._functional',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\_functional.py',
+   'PYMODULE'),
+  ('importlib.resources._common',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\_common.py',
+   'PYMODULE'),
+  ('importlib.resources._adapters',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\resources\\_adapters.py',
+   'PYMODULE'),
+  ('tempfile',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tempfile.py',
+   'PYMODULE'),
+  ('random',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\random.py',
+   'PYMODULE'),
+  ('argparse',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\argparse.py',
+   'PYMODULE'),
+  ('textwrap',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\textwrap.py',
+   'PYMODULE'),
+  ('copy',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py',
+   'PYMODULE'),
+  ('gettext',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\gettext.py',
+   'PYMODULE'),
+  ('statistics',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\statistics.py',
+   'PYMODULE'),
+  ('decimal',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\decimal.py',
+   'PYMODULE'),
+  ('_pydecimal',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_pydecimal.py',
+   'PYMODULE'),
+  ('contextvars',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\contextvars.py',
+   'PYMODULE'),
+  ('fractions',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\fractions.py',
+   'PYMODULE'),
+  ('numbers',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\numbers.py',
+   'PYMODULE'),
+  ('hashlib',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\hashlib.py',
+   'PYMODULE'),
+  ('logging',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\logging\\__init__.py',
+   'PYMODULE'),
+  ('pickle',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pickle.py',
+   'PYMODULE'),
+  ('pprint',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pprint.py',
+   'PYMODULE'),
+  ('dataclasses',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\dataclasses.py',
+   'PYMODULE'),
+  ('_compat_pickle',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_compat_pickle.py',
+   'PYMODULE'),
+  ('threading',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\threading.py',
+   'PYMODULE'),
+  ('_threading_local',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_threading_local.py',
+   'PYMODULE'),
+  ('string',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\string.py',
+   'PYMODULE'),
+  ('bisect',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\bisect.py',
+   'PYMODULE'),
+  ('shutil',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\shutil.py',
+   'PYMODULE'),
+  ('tarfile',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tarfile.py',
+   'PYMODULE'),
+  ('gzip',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\gzip.py',
+   'PYMODULE'),
+  ('_compression',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_compression.py',
+   'PYMODULE'),
+  ('lzma',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\lzma.py',
+   'PYMODULE'),
+  ('bz2',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\bz2.py',
+   'PYMODULE'),
+  ('fnmatch',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\fnmatch.py',
+   'PYMODULE'),
+  ('zipfile',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\zipfile\\__init__.py',
+   'PYMODULE'),
+  ('zipfile._path',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\zipfile\\_path\\__init__.py',
+   'PYMODULE'),
+  ('zipfile._path.glob',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\zipfile\\_path\\glob.py',
+   'PYMODULE'),
+  ('py_compile',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\py_compile.py',
+   'PYMODULE'),
+  ('importlib._bootstrap_external',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\_bootstrap_external.py',
+   'PYMODULE'),
+  ('importlib.metadata',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\__init__.py',
+   'PYMODULE'),
+  ('csv',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\csv.py',
+   'PYMODULE'),
+  ('importlib.metadata._adapters',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\_adapters.py',
+   'PYMODULE'),
+  ('importlib.metadata._text',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\_text.py',
+   'PYMODULE'),
+  ('email.message',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\message.py',
+   'PYMODULE'),
+  ('email.policy',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\policy.py',
+   'PYMODULE'),
+  ('email.contentmanager',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\contentmanager.py',
+   'PYMODULE'),
+  ('email.quoprimime',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\quoprimime.py',
+   'PYMODULE'),
+  ('email.headerregistry',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\headerregistry.py',
+   'PYMODULE'),
+  ('email._header_value_parser',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\_header_value_parser.py',
+   'PYMODULE'),
+  ('urllib',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\__init__.py',
+   'PYMODULE'),
+  ('email.iterators',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\iterators.py',
+   'PYMODULE'),
+  ('email.generator',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\generator.py',
+   'PYMODULE'),
+  ('email._encoded_words',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\_encoded_words.py',
+   'PYMODULE'),
+  ('base64',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\base64.py',
+   'PYMODULE'),
+  ('getopt',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\getopt.py',
+   'PYMODULE'),
+  ('email.charset',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\charset.py',
+   'PYMODULE'),
+  ('email.encoders',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\encoders.py',
+   'PYMODULE'),
+  ('email.base64mime',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\base64mime.py',
+   'PYMODULE'),
+  ('email._policybase',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\_policybase.py',
+   'PYMODULE'),
+  ('email.header',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\header.py',
+   'PYMODULE'),
+  ('email.errors',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\errors.py',
+   'PYMODULE'),
+  ('email.utils',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\utils.py',
+   'PYMODULE'),
+  ('socket',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\socket.py',
+   'PYMODULE'),
+  ('selectors',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\selectors.py',
+   'PYMODULE'),
+  ('email._parseaddr',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\_parseaddr.py',
+   'PYMODULE'),
+  ('calendar',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\calendar.py',
+   'PYMODULE'),
+  ('datetime',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\datetime.py',
+   'PYMODULE'),
+  ('_pydatetime',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_pydatetime.py',
+   'PYMODULE'),
+  ('_strptime',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_strptime.py',
+   'PYMODULE'),
+  ('quopri',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\quopri.py',
+   'PYMODULE'),
+  ('importlib.abc',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\abc.py',
+   'PYMODULE'),
+  ('importlib._abc',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\_abc.py',
+   'PYMODULE'),
+  ('importlib._bootstrap',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\_bootstrap.py',
+   'PYMODULE'),
+  ('importlib.metadata._itertools',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\_itertools.py',
+   'PYMODULE'),
+  ('importlib.metadata._functools',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\_functools.py',
+   'PYMODULE'),
+  ('importlib.metadata._collections',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\_collections.py',
+   'PYMODULE'),
+  ('importlib.metadata._meta',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\metadata\\_meta.py',
+   'PYMODULE'),
+  ('email',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\__init__.py',
+   'PYMODULE'),
+  ('email.parser',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\parser.py',
+   'PYMODULE'),
+  ('email.feedparser',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\email\\feedparser.py',
+   'PYMODULE'),
+  ('json',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\json\\__init__.py',
+   'PYMODULE'),
+  ('json.encoder',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\json\\encoder.py',
+   'PYMODULE'),
+  ('json.decoder',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\json\\decoder.py',
+   'PYMODULE'),
+  ('json.scanner',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\json\\scanner.py',
+   'PYMODULE'),
+  ('tokenize',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tokenize.py',
+   'PYMODULE'),
+  ('token',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\token.py',
+   'PYMODULE'),
+  ('pathlib',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pathlib\\__init__.py',
+   'PYMODULE'),
+  ('pathlib._local',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pathlib\\_local.py',
+   'PYMODULE'),
+  ('glob',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\glob.py',
+   'PYMODULE'),
+  ('pathlib._abc',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pathlib\\_abc.py',
+   'PYMODULE'),
+  ('contextlib',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\contextlib.py',
+   'PYMODULE'),
+  ('__future__',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\__future__.py',
+   'PYMODULE'),
+  ('inspect',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\inspect.py',
+   'PYMODULE'),
+  ('dis',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\dis.py',
+   'PYMODULE'),
+  ('opcode',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\opcode.py',
+   'PYMODULE'),
+  ('_opcode_metadata',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_opcode_metadata.py',
+   'PYMODULE'),
+  ('ast',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ast.py',
+   'PYMODULE'),
+  ('importlib.machinery',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\machinery.py',
+   'PYMODULE'),
+  ('importlib.util',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\util.py',
+   'PYMODULE'),
+  ('importlib',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\importlib\\__init__.py',
+   'PYMODULE'),
+  ('_colorize',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_colorize.py',
+   'PYMODULE'),
+  ('tracemalloc',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tracemalloc.py',
+   'PYMODULE'),
+  ('_py_abc',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_py_abc.py',
+   'PYMODULE'),
+  ('subprocess',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\subprocess.py',
+   'PYMODULE'),
+  ('signal',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\signal.py',
+   'PYMODULE'),
+  ('stringprep',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\stringprep.py',
+   'PYMODULE'),
+  ('rich.prompt',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\prompt.py',
+   'PYMODULE'),
+  ('rich.text',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\text.py',
+   'PYMODULE'),
+  ('rich.ansi',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\ansi.py',
+   'PYMODULE'),
+  ('pty',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pty.py',
+   'PYMODULE'),
+  ('tty',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\tty.py',
+   'PYMODULE'),
+  ('rich.color',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\color.py',
+   'PYMODULE'),
+  ('rich.terminal_theme',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\terminal_theme.py',
+   'PYMODULE'),
+  ('rich.palette',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\palette.py',
+   'PYMODULE'),
+  ('rich.repr',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\repr.py',
+   'PYMODULE'),
+  ('rich.color_triplet',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\color_triplet.py',
+   'PYMODULE'),
+  ('rich._palettes',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_palettes.py',
+   'PYMODULE'),
+  ('colorsys',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\colorsys.py',
+   'PYMODULE'),
+  ('rich.markup',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\markup.py',
+   'PYMODULE'),
+  ('rich.errors',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\errors.py',
+   'PYMODULE'),
+  ('rich._emoji_replace',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_emoji_replace.py',
+   'PYMODULE'),
+  ('rich._emoji_codes',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_emoji_codes.py',
+   'PYMODULE'),
+  ('rich.style',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\style.py',
+   'PYMODULE'),
+  ('rich.segment',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\segment.py',
+   'PYMODULE'),
+  ('rich.syntax',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\syntax.py',
+   'PYMODULE'),
+  ('rich.padding',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\padding.py',
+   'PYMODULE'),
+  ('pygments.util',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\util.py',
+   'PYMODULE'),
+  ('pygments',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\__init__.py',
+   'PYMODULE'),
+  ('pygments.styles.zenburn',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\zenburn.py',
+   'PYMODULE'),
+  ('pygments.styles.xcode',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\xcode.py',
+   'PYMODULE'),
+  ('pygments.styles.vs',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\vs.py',
+   'PYMODULE'),
+  ('pygments.styles.vim',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\vim.py',
+   'PYMODULE'),
+  ('pygments.styles.trac',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\trac.py',
+   'PYMODULE'),
+  ('pygments.styles.tango',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\tango.py',
+   'PYMODULE'),
+  ('pygments.styles.stata_light',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\stata_light.py',
+   'PYMODULE'),
+  ('pygments.styles.stata_dark',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\stata_dark.py',
+   'PYMODULE'),
+  ('pygments.styles.staroffice',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\staroffice.py',
+   'PYMODULE'),
+  ('pygments.styles.solarized',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\solarized.py',
+   'PYMODULE'),
+  ('pygments.styles.sas',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\sas.py',
+   'PYMODULE'),
+  ('pygments.styles.rrt',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\rrt.py',
+   'PYMODULE'),
+  ('pygments.styles.rainbow_dash',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\rainbow_dash.py',
+   'PYMODULE'),
+  ('pygments.styles.perldoc',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\perldoc.py',
+   'PYMODULE'),
+  ('pygments.styles.pastie',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\pastie.py',
+   'PYMODULE'),
+  ('pygments.styles.paraiso_light',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\paraiso_light.py',
+   'PYMODULE'),
+  ('pygments.styles.paraiso_dark',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\paraiso_dark.py',
+   'PYMODULE'),
+  ('pygments.styles.onedark',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\onedark.py',
+   'PYMODULE'),
+  ('pygments.styles.nord',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\nord.py',
+   'PYMODULE'),
+  ('pygments.styles.native',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\native.py',
+   'PYMODULE'),
+  ('pygments.styles.murphy',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\murphy.py',
+   'PYMODULE'),
+  ('pygments.styles.monokai',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\monokai.py',
+   'PYMODULE'),
+  ('pygments.styles.material',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\material.py',
+   'PYMODULE'),
+  ('pygments.styles.manni',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\manni.py',
+   'PYMODULE'),
+  ('pygments.styles.lovelace',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\lovelace.py',
+   'PYMODULE'),
+  ('pygments.styles.lilypond',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\lilypond.py',
+   'PYMODULE'),
+  ('pygments.styles.lightbulb',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\lightbulb.py',
+   'PYMODULE'),
+  ('pygments.styles.inkpot',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\inkpot.py',
+   'PYMODULE'),
+  ('pygments.styles.igor',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\igor.py',
+   'PYMODULE'),
+  ('pygments.styles.gruvbox',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\gruvbox.py',
+   'PYMODULE'),
+  ('pygments.styles.gh_dark',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\gh_dark.py',
+   'PYMODULE'),
+  ('pygments.styles.fruity',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\fruity.py',
+   'PYMODULE'),
+  ('pygments.styles.friendly_grayscale',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\friendly_grayscale.py',
+   'PYMODULE'),
+  ('pygments.styles.friendly',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\friendly.py',
+   'PYMODULE'),
+  ('pygments.styles.emacs',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\emacs.py',
+   'PYMODULE'),
+  ('pygments.styles.dracula',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\dracula.py',
+   'PYMODULE'),
+  ('pygments.styles.default',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\default.py',
+   'PYMODULE'),
+  ('pygments.styles.colorful',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\colorful.py',
+   'PYMODULE'),
+  ('pygments.styles.coffee',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\coffee.py',
+   'PYMODULE'),
+  ('pygments.styles.bw',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\bw.py',
+   'PYMODULE'),
+  ('pygments.styles.borland',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\borland.py',
+   'PYMODULE'),
+  ('pygments.styles.autumn',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\autumn.py',
+   'PYMODULE'),
+  ('pygments.styles.arduino',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\arduino.py',
+   'PYMODULE'),
+  ('pygments.styles.algol_nu',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\algol_nu.py',
+   'PYMODULE'),
+  ('pygments.styles.algol',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\algol.py',
+   'PYMODULE'),
+  ('pygments.styles.abap',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\abap.py',
+   'PYMODULE'),
+  ('pygments.styles._mapping',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\_mapping.py',
+   'PYMODULE'),
+  ('pygments.lexers.zig',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\zig.py',
+   'PYMODULE'),
+  ('pygments.lexers.yara',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\yara.py',
+   'PYMODULE'),
+  ('pygments.lexers.yang',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\yang.py',
+   'PYMODULE'),
+  ('pygments.lexers.xorg',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\xorg.py',
+   'PYMODULE'),
+  ('pygments.lexers.x10',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\x10.py',
+   'PYMODULE'),
+  ('pygments.lexers.wren',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\wren.py',
+   'PYMODULE'),
+  ('pygments.lexers.wowtoc',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\wowtoc.py',
+   'PYMODULE'),
+  ('pygments.lexers.whiley',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\whiley.py',
+   'PYMODULE'),
+  ('pygments.lexers.wgsl',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\wgsl.py',
+   'PYMODULE'),
+  ('pygments.lexers.webmisc',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\webmisc.py',
+   'PYMODULE'),
+  ('pygments.lexers.webidl',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\webidl.py',
+   'PYMODULE'),
+  ('pygments.lexers.webassembly',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\webassembly.py',
+   'PYMODULE'),
+  ('pygments.lexers.web',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\web.py',
+   'PYMODULE'),
+  ('pygments.lexers.vyper',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\vyper.py',
+   'PYMODULE'),
+  ('pygments.lexers.vip',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\vip.py',
+   'PYMODULE'),
+  ('pygments.lexers.verifpal',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\verifpal.py',
+   'PYMODULE'),
+  ('pygments.lexers.verification',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\verification.py',
+   'PYMODULE'),
+  ('pygments.lexers.varnish',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\varnish.py',
+   'PYMODULE'),
+  ('pygments.lexers.usd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\usd.py',
+   'PYMODULE'),
+  ('pygments.lexers.urbi',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\urbi.py',
+   'PYMODULE'),
+  ('pygments.lexers.unicon',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\unicon.py',
+   'PYMODULE'),
+  ('pygments.lexers.ul4',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\ul4.py',
+   'PYMODULE'),
+  ('pygments.lexers.typst',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\typst.py',
+   'PYMODULE'),
+  ('pygments.lexers.typoscript',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\typoscript.py',
+   'PYMODULE'),
+  ('pygments.lexers.trafficscript',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\trafficscript.py',
+   'PYMODULE'),
+  ('pygments.lexers.tnt',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\tnt.py',
+   'PYMODULE'),
+  ('pygments.lexers.tls',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\tls.py',
+   'PYMODULE'),
+  ('pygments.lexers.tlb',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\tlb.py',
+   'PYMODULE'),
+  ('pygments.lexers.thingsdb',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\thingsdb.py',
+   'PYMODULE'),
+  ('pygments.lexers.theorem',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\theorem.py',
+   'PYMODULE'),
+  ('pygments.lexers.textfmts',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\textfmts.py',
+   'PYMODULE'),
+  ('pygments.lexers.textedit',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\textedit.py',
+   'PYMODULE'),
+  ('pygments.lexers.text',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\text.py',
+   'PYMODULE'),
+  ('pygments.lexers.testing',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\testing.py',
+   'PYMODULE'),
+  ('pygments.lexers.teraterm',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\teraterm.py',
+   'PYMODULE'),
+  ('pygments.lexers.templates',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\templates.py',
+   'PYMODULE'),
+  ('pygments.lexers.teal',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\teal.py',
+   'PYMODULE'),
+  ('pygments.lexers.tcl',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\tcl.py',
+   'PYMODULE'),
+  ('pygments.lexers.tal',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\tal.py',
+   'PYMODULE'),
+  ('pygments.lexers.tact',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\tact.py',
+   'PYMODULE'),
+  ('pygments.lexers.tablegen',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\tablegen.py',
+   'PYMODULE'),
+  ('pygments.lexers.supercollider',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\supercollider.py',
+   'PYMODULE'),
+  ('pygments.lexers.stata',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\stata.py',
+   'PYMODULE'),
+  ('pygments.lexers.srcinfo',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\srcinfo.py',
+   'PYMODULE'),
+  ('pygments.lexers.sql',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\sql.py',
+   'PYMODULE'),
+  ('pygments.lexers.spice',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\spice.py',
+   'PYMODULE'),
+  ('pygments.lexers.special',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\special.py',
+   'PYMODULE'),
+  ('pygments.lexers.sophia',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\sophia.py',
+   'PYMODULE'),
+  ('pygments.lexers.soong',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\soong.py',
+   'PYMODULE'),
+  ('pygments.lexers.solidity',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\solidity.py',
+   'PYMODULE'),
+  ('pygments.lexers.snobol',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\snobol.py',
+   'PYMODULE'),
+  ('pygments.lexers.smv',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\smv.py',
+   'PYMODULE'),
+  ('pygments.lexers.smithy',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\smithy.py',
+   'PYMODULE'),
+  ('pygments.lexers.smalltalk',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\smalltalk.py',
+   'PYMODULE'),
+  ('pygments.lexers.slash',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\slash.py',
+   'PYMODULE'),
+  ('pygments.lexers.sieve',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\sieve.py',
+   'PYMODULE'),
+  ('pygments.lexers.shell',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\shell.py',
+   'PYMODULE'),
+  ('pygments.lexers.sgf',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\sgf.py',
+   'PYMODULE'),
+  ('pygments.lexers.scripting',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\scripting.py',
+   'PYMODULE'),
+  ('pygments.lexers.scdoc',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\scdoc.py',
+   'PYMODULE'),
+  ('pygments.lexers.savi',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\savi.py',
+   'PYMODULE'),
+  ('pygments.lexers.sas',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\sas.py',
+   'PYMODULE'),
+  ('pygments.lexers.rust',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\rust.py',
+   'PYMODULE'),
+  ('pygments.lexers.ruby',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\ruby.py',
+   'PYMODULE'),
+  ('pygments.lexers.robotframework',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\robotframework.py',
+   'PYMODULE'),
+  ('pygments.lexers.roboconf',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\roboconf.py',
+   'PYMODULE'),
+  ('pygments.lexers.rnc',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\rnc.py',
+   'PYMODULE'),
+  ('pygments.lexers.rita',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\rita.py',
+   'PYMODULE'),
+  ('pygments.lexers.ride',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\ride.py',
+   'PYMODULE'),
+  ('pygments.lexers.resource',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\resource.py',
+   'PYMODULE'),
+  ('pygments.lexers.rego',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\rego.py',
+   'PYMODULE'),
+  ('pygments.lexers.rebol',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\rebol.py',
+   'PYMODULE'),
+  ('pygments.lexers.rdf',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\rdf.py',
+   'PYMODULE'),
+  ('pygments.lexers.r',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\r.py',
+   'PYMODULE'),
+  ('pygments.lexers.qvt',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\qvt.py',
+   'PYMODULE'),
+  ('pygments.lexers.qlik',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\qlik.py',
+   'PYMODULE'),
+  ('pygments.lexers.q',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\q.py',
+   'PYMODULE'),
+  ('pygments.lexers.python',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\python.py',
+   'PYMODULE'),
+  ('pygments.lexers.ptx',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\ptx.py',
+   'PYMODULE'),
+  ('pygments.lexers.prql',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\prql.py',
+   'PYMODULE'),
+  ('pygments.lexers.promql',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\promql.py',
+   'PYMODULE'),
+  ('pygments.lexers.prolog',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\prolog.py',
+   'PYMODULE'),
+  ('pygments.lexers.procfile',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\procfile.py',
+   'PYMODULE'),
+  ('pygments.lexers.praat',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\praat.py',
+   'PYMODULE'),
+  ('pygments.lexers.pony',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\pony.py',
+   'PYMODULE'),
+  ('pygments.lexers.pointless',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\pointless.py',
+   'PYMODULE'),
+  ('pygments.lexers.php',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\php.py',
+   'PYMODULE'),
+  ('pygments.lexers.phix',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\phix.py',
+   'PYMODULE'),
+  ('pygments.lexers.perl',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\perl.py',
+   'PYMODULE'),
+  ('pygments.lexers.pddl',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\pddl.py',
+   'PYMODULE'),
+  ('pygments.lexers.pawn',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\pawn.py',
+   'PYMODULE'),
+  ('pygments.lexers.pascal',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\pascal.py',
+   'PYMODULE'),
+  ('pygments.scanner',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\scanner.py',
+   'PYMODULE'),
+  ('pygments.lexers.parsers',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\parsers.py',
+   'PYMODULE'),
+  ('pygments.lexers.parasail',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\parasail.py',
+   'PYMODULE'),
+  ('pygments.lexers.other',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\other.py',
+   'PYMODULE'),
+  ('pygments.lexers.openscad',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\openscad.py',
+   'PYMODULE'),
+  ('pygments.lexers.ooc',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\ooc.py',
+   'PYMODULE'),
+  ('pygments.lexers.objective',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\objective.py',
+   'PYMODULE'),
+  ('pygments.lexers.oberon',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\oberon.py',
+   'PYMODULE'),
+  ('pygments.lexers.numbair',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\numbair.py',
+   'PYMODULE'),
+  ('pygments.lexers.nix',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\nix.py',
+   'PYMODULE'),
+  ('pygments.lexers.nit',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\nit.py',
+   'PYMODULE'),
+  ('pygments.lexers.nimrod',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\nimrod.py',
+   'PYMODULE'),
+  ('pygments.lexers.ncl',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\ncl.py',
+   'PYMODULE'),
+  ('pygments.lexers.mosel',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\mosel.py',
+   'PYMODULE'),
+  ('pygments.lexers.monte',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\monte.py',
+   'PYMODULE'),
+  ('pygments.lexers.mojo',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\mojo.py',
+   'PYMODULE'),
+  ('pygments.lexers.modula2',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\modula2.py',
+   'PYMODULE'),
+  ('pygments.lexers.modeling',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\modeling.py',
+   'PYMODULE'),
+  ('pygments.lexers.ml',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\ml.py',
+   'PYMODULE'),
+  ('pygments.lexers.mips',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\mips.py',
+   'PYMODULE'),
+  ('pygments.lexers.minecraft',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\minecraft.py',
+   'PYMODULE'),
+  ('pygments.lexers.mime',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\mime.py',
+   'PYMODULE'),
+  ('pygments.lexers.meson',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\meson.py',
+   'PYMODULE'),
+  ('pygments.lexers.maxima',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\maxima.py',
+   'PYMODULE'),
+  ('pygments.lexers.matlab',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\matlab.py',
+   'PYMODULE'),
+  ('pygments.lexers.math',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\math.py',
+   'PYMODULE'),
+  ('pygments.lexers.markup',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\markup.py',
+   'PYMODULE'),
+  ('pygments.lexers.maple',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\maple.py',
+   'PYMODULE'),
+  ('pygments.lexers.make',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\make.py',
+   'PYMODULE'),
+  ('pygments.lexers.macaulay2',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\macaulay2.py',
+   'PYMODULE'),
+  ('pygments.lexers.lisp',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\lisp.py',
+   'PYMODULE'),
+  ('pygments.lexers.lilypond',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\lilypond.py',
+   'PYMODULE'),
+  ('pygments.lexers.lean',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\lean.py',
+   'PYMODULE'),
+  ('pygments.lexers.ldap',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\ldap.py',
+   'PYMODULE'),
+  ('pygments.lexers.kusto',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\kusto.py',
+   'PYMODULE'),
+  ('pygments.lexers.kuin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\kuin.py',
+   'PYMODULE'),
+  ('pygments.lexers.jvm',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\jvm.py',
+   'PYMODULE'),
+  ('pygments.lexers.julia',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\julia.py',
+   'PYMODULE'),
+  ('pygments.lexers.jsx',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\jsx.py',
+   'PYMODULE'),
+  ('pygments.lexers.jsonnet',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\jsonnet.py',
+   'PYMODULE'),
+  ('pygments.lexers.json5',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\json5.py',
+   'PYMODULE'),
+  ('pygments.lexers.jslt',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\jslt.py',
+   'PYMODULE'),
+  ('pygments.lexers.jmespath',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\jmespath.py',
+   'PYMODULE'),
+  ('pygments.lexers.javascript',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\javascript.py',
+   'PYMODULE'),
+  ('pygments.lexers.j',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\j.py',
+   'PYMODULE'),
+  ('pygments.lexers.iolang',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\iolang.py',
+   'PYMODULE'),
+  ('pygments.lexers.int_fiction',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\int_fiction.py',
+   'PYMODULE'),
+  ('pygments.lexers.installers',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\installers.py',
+   'PYMODULE'),
+  ('pygments.lexers.inferno',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\inferno.py',
+   'PYMODULE'),
+  ('pygments.lexers.igor',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\igor.py',
+   'PYMODULE'),
+  ('pygments.lexers.idl',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\idl.py',
+   'PYMODULE'),
+  ('pygments.lexers.html',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\html.py',
+   'PYMODULE'),
+  ('pygments.lexers.hexdump',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\hexdump.py',
+   'PYMODULE'),
+  ('pygments.lexers.hdl',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\hdl.py',
+   'PYMODULE'),
+  ('pygments.lexers.haxe',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\haxe.py',
+   'PYMODULE'),
+  ('pygments.lexers.haskell',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\haskell.py',
+   'PYMODULE'),
+  ('pygments.lexers.hare',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\hare.py',
+   'PYMODULE'),
+  ('pygments.lexers.gsql',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\gsql.py',
+   'PYMODULE'),
+  ('pygments.lexers.graphviz',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\graphviz.py',
+   'PYMODULE'),
+  ('pygments.lexers.graphql',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\graphql.py',
+   'PYMODULE'),
+  ('pygments.lexers.graphics',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\graphics.py',
+   'PYMODULE'),
+  ('pygments.lexers.graph',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\graph.py',
+   'PYMODULE'),
+  ('pygments.lexers.grammar_notation',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\grammar_notation.py',
+   'PYMODULE'),
+  ('pygments.lexers.go',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\go.py',
+   'PYMODULE'),
+  ('pygments.lexers.gleam',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\gleam.py',
+   'PYMODULE'),
+  ('pygments.lexers.gdscript',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\gdscript.py',
+   'PYMODULE'),
+  ('pygments.lexers.gcodelexer',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\gcodelexer.py',
+   'PYMODULE'),
+  ('pygments.lexers.futhark',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\futhark.py',
+   'PYMODULE'),
+  ('pygments.lexers.functional',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\functional.py',
+   'PYMODULE'),
+  ('pygments.lexers.func',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\func.py',
+   'PYMODULE'),
+  ('pygments.lexers.freefem',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\freefem.py',
+   'PYMODULE'),
+  ('pygments.lexers.foxpro',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\foxpro.py',
+   'PYMODULE'),
+  ('pygments.lexers.fortran',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\fortran.py',
+   'PYMODULE'),
+  ('pygments.lexers.forth',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\forth.py',
+   'PYMODULE'),
+  ('pygments.lexers.floscript',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\floscript.py',
+   'PYMODULE'),
+  ('pygments.lexers.fift',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\fift.py',
+   'PYMODULE'),
+  ('pygments.lexers.felix',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\felix.py',
+   'PYMODULE'),
+  ('pygments.lexers.fantom',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\fantom.py',
+   'PYMODULE'),
+  ('pygments.lexers.factor',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\factor.py',
+   'PYMODULE'),
+  ('pygments.lexers.ezhil',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\ezhil.py',
+   'PYMODULE'),
+  ('pygments.lexers.esoteric',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\esoteric.py',
+   'PYMODULE'),
+  ('pygments.lexers.erlang',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\erlang.py',
+   'PYMODULE'),
+  ('pygments.lexers.email',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\email.py',
+   'PYMODULE'),
+  ('pygments.lexers.elpi',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\elpi.py',
+   'PYMODULE'),
+  ('pygments.lexers.elm',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\elm.py',
+   'PYMODULE'),
+  ('pygments.lexers.eiffel',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\eiffel.py',
+   'PYMODULE'),
+  ('pygments.lexers.ecl',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\ecl.py',
+   'PYMODULE'),
+  ('pygments.lexers.dylan',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\dylan.py',
+   'PYMODULE'),
+  ('pygments.lexers.dsls',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\dsls.py',
+   'PYMODULE'),
+  ('pygments.lexers.dotnet',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\dotnet.py',
+   'PYMODULE'),
+  ('pygments.lexers.dns',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\dns.py',
+   'PYMODULE'),
+  ('pygments.lexers.diff',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\diff.py',
+   'PYMODULE'),
+  ('pygments.lexers.devicetree',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\devicetree.py',
+   'PYMODULE'),
+  ('pygments.lexers.dax',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\dax.py',
+   'PYMODULE'),
+  ('pygments.lexers.data',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\data.py',
+   'PYMODULE'),
+  ('pygments.lexers.dalvik',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\dalvik.py',
+   'PYMODULE'),
+  ('pygments.lexers.d',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\d.py',
+   'PYMODULE'),
+  ('pygments.lexers.css',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\css.py',
+   'PYMODULE'),
+  ('pygments.lexers.csound',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\csound.py',
+   'PYMODULE'),
+  ('pygments.lexers.crystal',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\crystal.py',
+   'PYMODULE'),
+  ('pygments.lexers.cplint',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\cplint.py',
+   'PYMODULE'),
+  ('pygments.lexers.console',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\console.py',
+   'PYMODULE'),
+  ('pygments.lexers.configs',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\configs.py',
+   'PYMODULE'),
+  ('pygments.lexers.compiled',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\compiled.py',
+   'PYMODULE'),
+  ('pygments.lexers.comal',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\comal.py',
+   'PYMODULE'),
+  ('pygments.lexers.codeql',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\codeql.py',
+   'PYMODULE'),
+  ('pygments.lexers.clean',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\clean.py',
+   'PYMODULE'),
+  ('pygments.lexers.chapel',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\chapel.py',
+   'PYMODULE'),
+  ('pygments.lexers.cddl',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\cddl.py',
+   'PYMODULE'),
+  ('pygments.lexers.carbon',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\carbon.py',
+   'PYMODULE'),
+  ('pygments.lexers.capnproto',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\capnproto.py',
+   'PYMODULE'),
+  ('pygments.lexers.c_like',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\c_like.py',
+   'PYMODULE'),
+  ('pygments.lexers.c_cpp',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\c_cpp.py',
+   'PYMODULE'),
+  ('pygments.lexers.business',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\business.py',
+   'PYMODULE'),
+  ('pygments.lexers.bqn',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\bqn.py',
+   'PYMODULE'),
+  ('pygments.lexers.boa',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\boa.py',
+   'PYMODULE'),
+  ('pygments.lexers.blueprint',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\blueprint.py',
+   'PYMODULE'),
+  ('pygments.lexers.bibtex',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\bibtex.py',
+   'PYMODULE'),
+  ('pygments.lexers.berry',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\berry.py',
+   'PYMODULE'),
+  ('pygments.lexers.bdd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\bdd.py',
+   'PYMODULE'),
+  ('pygments.lexers.basic',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\basic.py',
+   'PYMODULE'),
+  ('pygments.lexers.bare',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\bare.py',
+   'PYMODULE'),
+  ('pygments.lexers.automation',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\automation.py',
+   'PYMODULE'),
+  ('pygments.lexers.asn1',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\asn1.py',
+   'PYMODULE'),
+  ('pygments.lexers.asm',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\asm.py',
+   'PYMODULE'),
+  ('pygments.lexers.asc',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\asc.py',
+   'PYMODULE'),
+  ('pygments.lexers.arturo',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\arturo.py',
+   'PYMODULE'),
+  ('pygments.lexers.arrow',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\arrow.py',
+   'PYMODULE'),
+  ('pygments.lexers.archetype',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\archetype.py',
+   'PYMODULE'),
+  ('pygments.lexers.apl',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\apl.py',
+   'PYMODULE'),
+  ('pygments.lexers.apdlexer',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\apdlexer.py',
+   'PYMODULE'),
+  ('pygments.lexers.ampl',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\ampl.py',
+   'PYMODULE'),
+  ('pygments.lexers.amdgpu',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\amdgpu.py',
+   'PYMODULE'),
+  ('pygments.lexers.ambient',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\ambient.py',
+   'PYMODULE'),
+  ('pygments.lexers.algebra',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\algebra.py',
+   'PYMODULE'),
+  ('pygments.lexers.agile',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\agile.py',
+   'PYMODULE'),
+  ('pygments.unistring',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\unistring.py',
+   'PYMODULE'),
+  ('pygments.lexers.ada',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\ada.py',
+   'PYMODULE'),
+  ('pygments.lexers.actionscript',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\actionscript.py',
+   'PYMODULE'),
+  ('pygments.lexers._vim_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_vim_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._vbscript_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_vbscript_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._usd_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_usd_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._tsql_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_tsql_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._stata_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_stata_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._stan_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_stan_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._sql_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_sql_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._sourcemod_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_sourcemod_builtins.py',
+   'PYMODULE'),
+  ('urllib.request',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\request.py',
+   'PYMODULE'),
+  ('ipaddress',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ipaddress.py',
+   'PYMODULE'),
+  ('getpass',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\getpass.py',
+   'PYMODULE'),
+  ('nturl2path',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\nturl2path.py',
+   'PYMODULE'),
+  ('ftplib',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ftplib.py',
+   'PYMODULE'),
+  ('netrc',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\netrc.py',
+   'PYMODULE'),
+  ('mimetypes',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\mimetypes.py',
+   'PYMODULE'),
+  ('http.cookiejar',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\cookiejar.py',
+   'PYMODULE'),
+  ('http',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\__init__.py',
+   'PYMODULE'),
+  ('ssl',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ssl.py',
+   'PYMODULE'),
+  ('urllib.response',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\response.py',
+   'PYMODULE'),
+  ('urllib.error',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\error.py',
+   'PYMODULE'),
+  ('http.client',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\client.py',
+   'PYMODULE'),
+  ('pygments.lexers._scilab_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_scilab_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._scheme_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_scheme_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._qlik_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_qlik_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._postgres_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_postgres_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._php_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_php_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._openedge_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_openedge_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._mysql_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_mysql_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._mql_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_mql_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._mapping',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_mapping.py',
+   'PYMODULE'),
+  ('pygments.lexers._luau_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_luau_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._lua_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_lua_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._lilypond_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_lilypond_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._lasso_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_lasso_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._julia_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_julia_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._googlesql_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_googlesql_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._css_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_css_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._csound_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_csound_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._cocoa_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_cocoa_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._cl_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_cl_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._asy_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_asy_builtins.py',
+   'PYMODULE'),
+  ('pygments.lexers._ada_builtins',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\_ada_builtins.py',
+   'PYMODULE'),
+  ('pygments.formatters.terminal256',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\formatters\\terminal256.py',
+   'PYMODULE'),
+  ('pygments.console',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\console.py',
+   'PYMODULE'),
+  ('pygments.formatters.terminal',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\formatters\\terminal.py',
+   'PYMODULE'),
+  ('pygments.formatters.svg',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\formatters\\svg.py',
+   'PYMODULE'),
+  ('pygments.formatters.rtf',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\formatters\\rtf.py',
+   'PYMODULE'),
+  ('pygments.formatters.pangomarkup',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\formatters\\pangomarkup.py',
+   'PYMODULE'),
+  ('pygments.formatters.other',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\formatters\\other.py',
+   'PYMODULE'),
+  ('pygments.formatters.latex',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\formatters\\latex.py',
+   'PYMODULE'),
+  ('pygments.formatters.irc',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\formatters\\irc.py',
+   'PYMODULE'),
+  ('pygments.formatters.img',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\formatters\\img.py',
+   'PYMODULE'),
+  ('PIL.ImageFont',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImageFont.py',
+   'PYMODULE'),
+  ('packaging.version',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\packaging\\version.py',
+   'PYMODULE'),
+  ('packaging',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\packaging\\__init__.py',
+   'PYMODULE'),
+  ('packaging._structures',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\packaging\\_structures.py',
+   'PYMODULE'),
+  ('PIL.ImageFile',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImageFile.py',
+   'PYMODULE'),
+  ('PIL.TiffImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\TiffImagePlugin.py',
+   'PYMODULE'),
+  ('PIL._binary',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\_binary.py',
+   'PYMODULE'),
+  ('PIL.TiffTags',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\TiffTags.py',
+   'PYMODULE'),
+  ('PIL.ImagePalette',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImagePalette.py',
+   'PYMODULE'),
+  ('PIL.PaletteFile',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\PaletteFile.py',
+   'PYMODULE'),
+  ('PIL.ImageColor',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImageColor.py',
+   'PYMODULE'),
+  ('PIL.GimpPaletteFile',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\GimpPaletteFile.py',
+   'PYMODULE'),
+  ('PIL.GimpGradientFile',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\GimpGradientFile.py',
+   'PYMODULE'),
+  ('PIL.ImageOps',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImageOps.py',
+   'PYMODULE'),
+  ('PIL._deprecate',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\_deprecate.py',
+   'PYMODULE'),
+  ('PIL.ExifTags',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ExifTags.py',
+   'PYMODULE'),
+  ('PIL._util',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\_util.py',
+   'PYMODULE'),
+  ('PIL._typing',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\_typing.py',
+   'PYMODULE'),
+  ('typing_extensions',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\typing_extensions.py',
+   'PYMODULE'),
+  ('PIL.features',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\features.py',
+   'PYMODULE'),
+  ('PIL.ImageDraw',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImageDraw.py',
+   'PYMODULE'),
+  ('PIL.ImageDraw2',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImageDraw2.py',
+   'PYMODULE'),
+  ('PIL.ImagePath',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImagePath.py',
+   'PYMODULE'),
+  ('PIL.Image',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\Image.py',
+   'PYMODULE'),
+  ('PIL.XpmImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\XpmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.XbmImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\XbmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.XVThumbImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\XVThumbImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.WmfImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\WmfImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.WebPImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\WebPImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.TgaImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\TgaImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.SunImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\SunImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.SpiderImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\SpiderImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.ImageTk',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImageTk.py',
+   'PYMODULE'),
+  ('PIL.SgiImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\SgiImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.QoiImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\QoiImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PsdImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\PsdImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PixarImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\PixarImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PdfImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\PdfImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PdfParser',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\PdfParser.py',
+   'PYMODULE'),
+  ('PIL.ImageSequence',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImageSequence.py',
+   'PYMODULE'),
+  ('PIL.PcxImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\PcxImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PcdImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\PcdImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.PalmImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\PalmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MspImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\MspImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MpoImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\MpoImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MpegImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\MpegImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.MicImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\MicImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.McIdasImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\McIdasImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.Jpeg2KImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\Jpeg2KImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.IptcImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\IptcImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.ImtImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImtImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.ImImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.IcoImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\IcoImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.IcnsImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\IcnsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.Hdf5StubImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\Hdf5StubImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.GribStubImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\GribStubImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.GbrImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\GbrImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.FtexImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\FtexImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.FpxImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\FpxImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.FliImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\FliImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.FitsImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\FitsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.EpsImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\EpsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.DdsImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\DdsImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.DcxImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\DcxImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.CurImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\CurImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.BufrStubImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\BufrStubImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.BlpImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\BlpImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.AvifImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\AvifImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.ImageShow',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImageShow.py',
+   'PYMODULE'),
+  ('shlex',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\shlex.py',
+   'PYMODULE'),
+  ('PIL.ImageCms',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImageCms.py',
+   'PYMODULE'),
+  ('PIL.ImageWin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImageWin.py',
+   'PYMODULE'),
+  ('PIL.PngImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\PngImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.ImageChops',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImageChops.py',
+   'PYMODULE'),
+  ('PIL.PpmImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\PpmImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.JpegImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\JpegImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.JpegPresets',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\JpegPresets.py',
+   'PYMODULE'),
+  ('PIL.GifImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\GifImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.ImageMath',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImageMath.py',
+   'PYMODULE'),
+  ('PIL.BmpImagePlugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\BmpImagePlugin.py',
+   'PYMODULE'),
+  ('PIL.ImageQt',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImageQt.py',
+   'PYMODULE'),
+  ('PIL.ImageFilter',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImageFilter.py',
+   'PYMODULE'),
+  ('xml.etree.ElementTree',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\etree\\ElementTree.py',
+   'PYMODULE'),
+  ('xml.etree.cElementTree',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\etree\\cElementTree.py',
+   'PYMODULE'),
+  ('xml.etree.ElementInclude',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\etree\\ElementInclude.py',
+   'PYMODULE'),
+  ('xml.parsers.expat',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\parsers\\expat.py',
+   'PYMODULE'),
+  ('xml.parsers',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\parsers\\__init__.py',
+   'PYMODULE'),
+  ('xml',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\__init__.py',
+   'PYMODULE'),
+  ('xml.sax.expatreader',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\sax\\expatreader.py',
+   'PYMODULE'),
+  ('xml.sax.saxutils',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\sax\\saxutils.py',
+   'PYMODULE'),
+  ('xml.sax',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\sax\\__init__.py',
+   'PYMODULE'),
+  ('xml.sax.handler',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\sax\\handler.py',
+   'PYMODULE'),
+  ('xml.sax._exceptions',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\sax\\_exceptions.py',
+   'PYMODULE'),
+  ('xml.sax.xmlreader',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\sax\\xmlreader.py',
+   'PYMODULE'),
+  ('xml.etree.ElementPath',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\etree\\ElementPath.py',
+   'PYMODULE'),
+  ('xml.etree',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xml\\etree\\__init__.py',
+   'PYMODULE'),
+  ('PIL.ImageMode',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\ImageMode.py',
+   'PYMODULE'),
+  ('PIL',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\__init__.py',
+   'PYMODULE'),
+  ('PIL._version',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\_version.py',
+   'PYMODULE'),
+  ('pygments.formatters.html',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\formatters\\html.py',
+   'PYMODULE'),
+  ('pygments.formatters.groff',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\formatters\\groff.py',
+   'PYMODULE'),
+  ('pygments.formatters.bbcode',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\formatters\\bbcode.py',
+   'PYMODULE'),
+  ('pygments.formatters._mapping',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\formatters\\_mapping.py',
+   'PYMODULE'),
+  ('pygments.formatters',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\formatters\\__init__.py',
+   'PYMODULE'),
+  ('pygments.plugin',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\plugin.py',
+   'PYMODULE'),
+  ('pygments.formatter',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\formatter.py',
+   'PYMODULE'),
+  ('pygments.token',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\token.py',
+   'PYMODULE'),
+  ('pygments.styles',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\styles\\__init__.py',
+   'PYMODULE'),
+  ('pygments.style',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\style.py',
+   'PYMODULE'),
+  ('pygments.lexers',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexers\\__init__.py',
+   'PYMODULE'),
+  ('pygments.modeline',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\modeline.py',
+   'PYMODULE'),
+  ('pygments.lexer',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\lexer.py',
+   'PYMODULE'),
+  ('pygments.regexopt',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\regexopt.py',
+   'PYMODULE'),
+  ('pygments.filters',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\filters\\__init__.py',
+   'PYMODULE'),
+  ('pygments.filter',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pygments\\filter.py',
+   'PYMODULE'),
+  ('rich.measure',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\measure.py',
+   'PYMODULE'),
+  ('rich.protocol',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\protocol.py',
+   'PYMODULE'),
+  ('rich.jupyter',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\jupyter.py',
+   'PYMODULE'),
+  ('rich.emoji',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\emoji.py',
+   'PYMODULE'),
+  ('rich.columns',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\columns.py',
+   'PYMODULE'),
+  ('rich.constrain',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\constrain.py',
+   'PYMODULE'),
+  ('rich.control',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\control.py',
+   'PYMODULE'),
+  ('rich.containers',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\containers.py',
+   'PYMODULE'),
+  ('rich.cells',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\cells.py',
+   'PYMODULE'),
+  ('rich._cell_widths',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_cell_widths.py',
+   'PYMODULE'),
+  ('rich.align',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\align.py',
+   'PYMODULE'),
+  ('rich.panel',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\panel.py',
+   'PYMODULE'),
+  ('rich.box',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\box.py',
+   'PYMODULE'),
+  ('rich.highlighter',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\highlighter.py',
+   'PYMODULE'),
+  ('rich._wrap',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_wrap.py',
+   'PYMODULE'),
+  ('rich._pick',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_pick.py',
+   'PYMODULE'),
+  ('rich._loop',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_loop.py',
+   'PYMODULE'),
+  ('rich',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\__init__.py',
+   'PYMODULE'),
+  ('rich._inspect',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_inspect.py',
+   'PYMODULE'),
+  ('rich.pretty',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\pretty.py',
+   'PYMODULE'),
+  ('rich.abc',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\abc.py',
+   'PYMODULE'),
+  ('rich._extension',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_extension.py',
+   'PYMODULE'),
+  ('rich.traceback',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\traceback.py',
+   'PYMODULE'),
+  ('rich.theme',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\theme.py',
+   'PYMODULE'),
+  ('rich.default_styles',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\default_styles.py',
+   'PYMODULE'),
+  ('configparser',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\configparser.py',
+   'PYMODULE'),
+  ('rich.scope',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\scope.py',
+   'PYMODULE'),
+  ('rich.themes',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\themes.py',
+   'PYMODULE'),
+  ('rich.table',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\table.py',
+   'PYMODULE'),
+  ('rich._timer',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_timer.py',
+   'PYMODULE'),
+  ('rich._ratio',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_ratio.py',
+   'PYMODULE'),
+  ('rich.console',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\console.py',
+   'PYMODULE'),
+  ('rich._windows_renderer',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_windows_renderer.py',
+   'PYMODULE'),
+  ('rich._win32_console',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_win32_console.py',
+   'PYMODULE'),
+  ('ctypes.wintypes',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\wintypes.py',
+   'PYMODULE'),
+  ('ctypes',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\__init__.py',
+   'PYMODULE'),
+  ('ctypes.util',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\util.py',
+   'PYMODULE'),
+  ('ctypes._aix',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\_aix.py',
+   'PYMODULE'),
+  ('ctypes.macholib.dyld',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\macholib\\dyld.py',
+   'PYMODULE'),
+  ('ctypes.macholib',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\macholib\\__init__.py',
+   'PYMODULE'),
+  ('ctypes.macholib.dylib',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\macholib\\dylib.py',
+   'PYMODULE'),
+  ('ctypes.macholib.framework',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\macholib\\framework.py',
+   'PYMODULE'),
+  ('ctypes._endian',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ctypes\\_endian.py',
+   'PYMODULE'),
+  ('rich.json',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\json.py',
+   'PYMODULE'),
+  ('rich.rule',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\rule.py',
+   'PYMODULE'),
+  ('rich.status',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\status.py',
+   'PYMODULE'),
+  ('rich.spinner',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\spinner.py',
+   'PYMODULE'),
+  ('rich._spinners',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_spinners.py',
+   'PYMODULE'),
+  ('rich.live',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\live.py',
+   'PYMODULE'),
+  ('rich.live_render',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\live_render.py',
+   'PYMODULE'),
+  ('rich.file_proxy',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\file_proxy.py',
+   'PYMODULE'),
+  ('rich._windows',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_windows.py',
+   'PYMODULE'),
+  ('platform',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\platform.py',
+   'PYMODULE'),
+  ('_ios_support',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_ios_support.py',
+   'PYMODULE'),
+  ('rich.styled',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\styled.py',
+   'PYMODULE'),
+  ('rich.screen',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\screen.py',
+   'PYMODULE'),
+  ('rich.region',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\region.py',
+   'PYMODULE'),
+  ('rich.pager',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\pager.py',
+   'PYMODULE'),
+  ('rich.__main__',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\__main__.py',
+   'PYMODULE'),
+  ('rich.markdown',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\markdown.py',
+   'PYMODULE'),
+  ('pydoc',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pydoc.py',
+   'PYMODULE'),
+  ('webbrowser',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\webbrowser.py',
+   'PYMODULE'),
+  ('http.server',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\server.py',
+   'PYMODULE'),
+  ('socketserver',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\socketserver.py',
+   'PYMODULE'),
+  ('pydoc_data.topics',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pydoc_data\\topics.py',
+   'PYMODULE'),
+  ('pydoc_data',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pydoc_data\\__init__.py',
+   'PYMODULE'),
+  ('_pyrepl.pager',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_pyrepl\\pager.py',
+   'PYMODULE'),
+  ('_pyrepl',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_pyrepl\\__init__.py',
+   'PYMODULE'),
+  ('sysconfig',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sysconfig\\__init__.py',
+   'PYMODULE'),
+  ('_aix_support',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_aix_support.py',
+   'PYMODULE'),
+  ('rich._stack',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_stack.py',
+   'PYMODULE'),
+  ('markdown_it.token',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\token.py',
+   'PYMODULE'),
+  ('markdown_it',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\__init__.py',
+   'PYMODULE'),
+  ('markdown_it.main',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\main.py',
+   'PYMODULE'),
+  ('markdown_it.utils',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\utils.py',
+   'PYMODULE'),
+  ('markdown_it.rules_core.state_core',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_core\\state_core.py',
+   'PYMODULE'),
+  ('markdown_it.rules_core',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_core\\__init__.py',
+   'PYMODULE'),
+  ('markdown_it.rules_core.text_join',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_core\\text_join.py',
+   'PYMODULE'),
+  ('markdown_it.rules_core.smartquotes',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_core\\smartquotes.py',
+   'PYMODULE'),
+  ('markdown_it.rules_core.replacements',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_core\\replacements.py',
+   'PYMODULE'),
+  ('markdown_it.rules_core.normalize',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_core\\normalize.py',
+   'PYMODULE'),
+  ('markdown_it.rules_core.linkify',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_core\\linkify.py',
+   'PYMODULE'),
+  ('markdown_it.rules_core.inline',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_core\\inline.py',
+   'PYMODULE'),
+  ('markdown_it.rules_core.block',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_core\\block.py',
+   'PYMODULE'),
+  ('markdown_it.ruler',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\ruler.py',
+   'PYMODULE'),
+  ('markdown_it.renderer',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\renderer.py',
+   'PYMODULE'),
+  ('markdown_it.parser_inline',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\parser_inline.py',
+   'PYMODULE'),
+  ('markdown_it.rules_inline.state_inline',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_inline\\state_inline.py',
+   'PYMODULE'),
+  ('markdown_it.rules_inline',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_inline\\__init__.py',
+   'PYMODULE'),
+  ('markdown_it.rules_inline.text',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_inline\\text.py',
+   'PYMODULE'),
+  ('markdown_it.rules_inline.newline',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_inline\\newline.py',
+   'PYMODULE'),
+  ('markdown_it.rules_inline.linkify',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_inline\\linkify.py',
+   'PYMODULE'),
+  ('markdown_it.rules_inline.link',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_inline\\link.py',
+   'PYMODULE'),
+  ('markdown_it.rules_inline.image',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_inline\\image.py',
+   'PYMODULE'),
+  ('markdown_it.rules_inline.html_inline',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_inline\\html_inline.py',
+   'PYMODULE'),
+  ('markdown_it.common.html_re',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\common\\html_re.py',
+   'PYMODULE'),
+  ('markdown_it.rules_inline.fragments_join',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_inline\\fragments_join.py',
+   'PYMODULE'),
+  ('markdown_it.rules_inline.escape',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_inline\\escape.py',
+   'PYMODULE'),
+  ('markdown_it.rules_inline.entity',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_inline\\entity.py',
+   'PYMODULE'),
+  ('markdown_it.common.entities',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\common\\entities.py',
+   'PYMODULE'),
+  ('html.entities',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\html\\entities.py',
+   'PYMODULE'),
+  ('markdown_it.rules_inline.balance_pairs',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_inline\\balance_pairs.py',
+   'PYMODULE'),
+  ('markdown_it.rules_inline.backticks',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_inline\\backticks.py',
+   'PYMODULE'),
+  ('markdown_it.rules_inline.autolink',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_inline\\autolink.py',
+   'PYMODULE'),
+  ('markdown_it.rules_inline.strikethrough',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_inline\\strikethrough.py',
+   'PYMODULE'),
+  ('markdown_it.rules_inline.emphasis',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_inline\\emphasis.py',
+   'PYMODULE'),
+  ('markdown_it.parser_core',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\parser_core.py',
+   'PYMODULE'),
+  ('markdown_it.parser_block',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\parser_block.py',
+   'PYMODULE'),
+  ('markdown_it.rules_block.state_block',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_block\\state_block.py',
+   'PYMODULE'),
+  ('markdown_it.common.utils',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\common\\utils.py',
+   'PYMODULE'),
+  ('markdown_it.common.normalize_url',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\common\\normalize_url.py',
+   'PYMODULE'),
+  ('mdurl',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\mdurl\\__init__.py',
+   'PYMODULE'),
+  ('mdurl._url',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\mdurl\\_url.py',
+   'PYMODULE'),
+  ('mdurl._parse',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\mdurl\\_parse.py',
+   'PYMODULE'),
+  ('mdurl._format',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\mdurl\\_format.py',
+   'PYMODULE'),
+  ('mdurl._encode',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\mdurl\\_encode.py',
+   'PYMODULE'),
+  ('mdurl._decode',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\mdurl\\_decode.py',
+   'PYMODULE'),
+  ('markdown_it.common',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\common\\__init__.py',
+   'PYMODULE'),
+  ('markdown_it.rules_block',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_block\\__init__.py',
+   'PYMODULE'),
+  ('markdown_it.rules_block.table',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_block\\table.py',
+   'PYMODULE'),
+  ('markdown_it.rules_block.reference',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_block\\reference.py',
+   'PYMODULE'),
+  ('markdown_it.rules_block.paragraph',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_block\\paragraph.py',
+   'PYMODULE'),
+  ('markdown_it.rules_block.list',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_block\\list.py',
+   'PYMODULE'),
+  ('markdown_it.rules_block.lheading',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_block\\lheading.py',
+   'PYMODULE'),
+  ('markdown_it.rules_block.html_block',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_block\\html_block.py',
+   'PYMODULE'),
+  ('markdown_it.common.html_blocks',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\common\\html_blocks.py',
+   'PYMODULE'),
+  ('markdown_it.rules_block.hr',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_block\\hr.py',
+   'PYMODULE'),
+  ('markdown_it.rules_block.heading',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_block\\heading.py',
+   'PYMODULE'),
+  ('markdown_it.rules_block.fence',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_block\\fence.py',
+   'PYMODULE'),
+  ('markdown_it.rules_block.code',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_block\\code.py',
+   'PYMODULE'),
+  ('markdown_it.rules_block.blockquote',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\rules_block\\blockquote.py',
+   'PYMODULE'),
+  ('markdown_it._punycode',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\_punycode.py',
+   'PYMODULE'),
+  ('markdown_it.presets',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\presets\\__init__.py',
+   'PYMODULE'),
+  ('markdown_it.presets.zero',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\presets\\zero.py',
+   'PYMODULE'),
+  ('markdown_it.presets.default',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\presets\\default.py',
+   'PYMODULE'),
+  ('markdown_it.presets.commonmark',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\presets\\commonmark.py',
+   'PYMODULE'),
+  ('markdown_it.helpers',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\helpers\\__init__.py',
+   'PYMODULE'),
+  ('markdown_it.helpers.parse_link_title',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\helpers\\parse_link_title.py',
+   'PYMODULE'),
+  ('markdown_it.helpers.parse_link_label',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\helpers\\parse_link_label.py',
+   'PYMODULE'),
+  ('markdown_it.helpers.parse_link_destination',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markdown_it\\helpers\\parse_link_destination.py',
+   'PYMODULE'),
+  ('rich._log_render',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_log_render.py',
+   'PYMODULE'),
+  ('rich._fileno',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_fileno.py',
+   'PYMODULE'),
+  ('rich._export_format',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_export_format.py',
+   'PYMODULE'),
+  ('rich._null_file',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\rich\\_null_file.py',
+   'PYMODULE'),
+  ('html',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\html\\__init__.py',
+   'PYMODULE'),
+  ('urllib.parse',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\urllib\\parse.py',
+   'PYMODULE'),
+  ('requests',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\__init__.py',
+   'PYMODULE'),
+  ('requests.status_codes',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\status_codes.py',
+   'PYMODULE'),
+  ('requests.structures',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\structures.py',
+   'PYMODULE'),
+  ('requests.compat',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\compat.py',
+   'PYMODULE'),
+  ('http.cookies',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\cookies.py',
+   'PYMODULE'),
+  ('requests.models',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\models.py',
+   'PYMODULE'),
+  ('idna',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\idna\\__init__.py',
+   'PYMODULE'),
+  ('idna.package_data',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\idna\\package_data.py',
+   'PYMODULE'),
+  ('idna.intranges',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\idna\\intranges.py',
+   'PYMODULE'),
+  ('idna.core',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\idna\\core.py',
+   'PYMODULE'),
+  ('idna.uts46data',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\idna\\uts46data.py',
+   'PYMODULE'),
+  ('idna.idnadata',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\idna\\idnadata.py',
+   'PYMODULE'),
+  ('requests.hooks',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\hooks.py',
+   'PYMODULE'),
+  ('requests.cookies',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\cookies.py',
+   'PYMODULE'),
+  ('requests.auth',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\auth.py',
+   'PYMODULE'),
+  ('requests._internal_utils',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\_internal_utils.py',
+   'PYMODULE'),
+  ('urllib3.util',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\util\\__init__.py',
+   'PYMODULE'),
+  ('urllib3.util.wait',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\util\\wait.py',
+   'PYMODULE'),
+  ('urllib3.util.url',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\util\\url.py',
+   'PYMODULE'),
+  ('urllib3.util.util',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\util\\util.py',
+   'PYMODULE'),
+  ('urllib3.util.timeout',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\util\\timeout.py',
+   'PYMODULE'),
+  ('urllib3.util.ssl_',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\util\\ssl_.py',
+   'PYMODULE'),
+  ('urllib3.util.ssltransport',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\util\\ssltransport.py',
+   'PYMODULE'),
+  ('hmac',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\hmac.py',
+   'PYMODULE'),
+  ('urllib3.util.retry',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\util\\retry.py',
+   'PYMODULE'),
+  ('urllib3.response',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\response.py',
+   'PYMODULE'),
+  ('urllib3.connection',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\connection.py',
+   'PYMODULE'),
+  ('urllib3.util.ssl_match_hostname',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\util\\ssl_match_hostname.py',
+   'PYMODULE'),
+  ('urllib3._version',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\_version.py',
+   'PYMODULE'),
+  ('urllib3.http2.probe',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\http2\\probe.py',
+   'PYMODULE'),
+  ('urllib3.http2',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\http2\\__init__.py',
+   'PYMODULE'),
+  ('urllib3.http2.connection',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\http2\\connection.py',
+   'PYMODULE'),
+  ('urllib3._collections',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\_collections.py',
+   'PYMODULE'),
+  ('urllib3._base_connection',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\_base_connection.py',
+   'PYMODULE'),
+  ('urllib3.connectionpool',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\connectionpool.py',
+   'PYMODULE'),
+  ('urllib3.util.proxy',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\util\\proxy.py',
+   'PYMODULE'),
+  ('urllib3._request_methods',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\_request_methods.py',
+   'PYMODULE'),
+  ('queue',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\queue.py',
+   'PYMODULE'),
+  ('urllib3.util.response',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\util\\response.py',
+   'PYMODULE'),
+  ('urllib3.util.request',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\util\\request.py',
+   'PYMODULE'),
+  ('urllib3.util.connection',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\util\\connection.py',
+   'PYMODULE'),
+  ('urllib3.filepost',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\filepost.py',
+   'PYMODULE'),
+  ('urllib3.fields',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\fields.py',
+   'PYMODULE'),
+  ('requests.api',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\api.py',
+   'PYMODULE'),
+  ('requests.sessions',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\sessions.py',
+   'PYMODULE'),
+  ('requests.adapters',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\adapters.py',
+   'PYMODULE'),
+  ('urllib3.contrib.socks',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\contrib\\socks.py',
+   'PYMODULE'),
+  ('urllib3.poolmanager',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\poolmanager.py',
+   'PYMODULE'),
+  ('requests.__version__',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\__version__.py',
+   'PYMODULE'),
+  ('requests.utils',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\utils.py',
+   'PYMODULE'),
+  ('requests.certs',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\certs.py',
+   'PYMODULE'),
+  ('certifi',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\certifi\\__init__.py',
+   'PYMODULE'),
+  ('certifi.core',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\certifi\\core.py',
+   'PYMODULE'),
+  ('requests.packages',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\packages.py',
+   'PYMODULE'),
+  ('urllib3.exceptions',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\exceptions.py',
+   'PYMODULE'),
+  ('urllib3.contrib.pyopenssl',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\contrib\\pyopenssl.py',
+   'PYMODULE'),
+  ('urllib3.contrib',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\contrib\\__init__.py',
+   'PYMODULE'),
+  ('charset_normalizer',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\charset_normalizer\\__init__.py',
+   'PYMODULE'),
+  ('charset_normalizer.version',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\charset_normalizer\\version.py',
+   'PYMODULE'),
+  ('charset_normalizer.utils',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\charset_normalizer\\utils.py',
+   'PYMODULE'),
+  ('charset_normalizer.constant',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\charset_normalizer\\constant.py',
+   'PYMODULE'),
+  ('charset_normalizer.models',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\charset_normalizer\\models.py',
+   'PYMODULE'),
+  ('charset_normalizer.cd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\charset_normalizer\\cd.py',
+   'PYMODULE'),
+  ('charset_normalizer.legacy',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\charset_normalizer\\legacy.py',
+   'PYMODULE'),
+  ('charset_normalizer.api',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\charset_normalizer\\api.py',
+   'PYMODULE'),
+  ('requests.exceptions',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\requests\\exceptions.py',
+   'PYMODULE'),
+  ('urllib3',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\__init__.py',
+   'PYMODULE'),
+  ('urllib3.contrib.emscripten',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\contrib\\emscripten\\__init__.py',
+   'PYMODULE'),
+  ('urllib3.contrib.emscripten.connection',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\contrib\\emscripten\\connection.py',
+   'PYMODULE'),
+  ('urllib3.contrib.emscripten.response',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\contrib\\emscripten\\response.py',
+   'PYMODULE'),
+  ('urllib3.contrib.emscripten.request',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\contrib\\emscripten\\request.py',
+   'PYMODULE'),
+  ('urllib3.contrib.emscripten.fetch',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\urllib3\\contrib\\emscripten\\fetch.py',
+   'PYMODULE')],
+ [('python313.dll',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\python313.dll',
+   'BINARY'),
+  ('_decimal.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_decimal.pyd',
+   'EXTENSION'),
+  ('_hashlib.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_hashlib.pyd',
+   'EXTENSION'),
+  ('_lzma.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_lzma.pyd',
+   'EXTENSION'),
+  ('_bz2.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_bz2.pyd',
+   'EXTENSION'),
+  ('select.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\select.pyd',
+   'EXTENSION'),
+  ('_socket.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_socket.pyd',
+   'EXTENSION'),
+  ('unicodedata.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\unicodedata.pyd',
+   'EXTENSION'),
+  ('_ssl.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_ssl.pyd',
+   'EXTENSION'),
+  ('PIL\\_imagingft.cp313-win_amd64.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\_imagingft.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('PIL\\_imaging.cp313-win_amd64.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\_imaging.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('PIL\\_webp.cp313-win_amd64.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\_webp.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('PIL\\_imagingtk.cp313-win_amd64.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\_imagingtk.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('PIL\\_avif.cp313-win_amd64.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\_avif.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('PIL\\_imagingcms.cp313-win_amd64.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\_imagingcms.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('PIL\\_imagingmath.cp313-win_amd64.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\_imagingmath.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('_elementtree.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_elementtree.pyd',
+   'EXTENSION'),
+  ('pyexpat.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\pyexpat.pyd',
+   'EXTENSION'),
+  ('_ctypes.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_ctypes.pyd',
+   'EXTENSION'),
+  ('_wmi.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_wmi.pyd',
+   'EXTENSION'),
+  ('_queue.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\_queue.pyd',
+   'EXTENSION'),
+  ('charset_normalizer\\md__mypyc.cp313-win_amd64.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\charset_normalizer\\md__mypyc.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('charset_normalizer\\md.cp313-win_amd64.pyd',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\charset_normalizer\\md.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('api-ms-win-crt-runtime-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-crt-runtime-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-filesystem-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-crt-filesystem-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-string-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-crt-string-l1-1-0.dll',
+   'BINARY'),
+  ('VCRUNTIME140.dll',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\VCRUNTIME140.dll',
+   'BINARY'),
+  ('api-ms-win-crt-locale-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-crt-locale-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-stdio-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-crt-stdio-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-environment-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-crt-environment-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-conio-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-crt-conio-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-process-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-crt-process-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-time-l1-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-crt-time-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-math-l1-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-crt-math-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-convert-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-crt-convert-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-heap-l1-1-0.dll',
+   'C:\\Program Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-crt-heap-l1-1-0.dll',
+   'BINARY'),
+  ('libcrypto-3.dll',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\libcrypto-3.dll',
+   'BINARY'),
+  ('libssl-3.dll',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\libssl-3.dll',
+   'BINARY'),
+  ('api-ms-win-crt-utility-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-crt-utility-l1-1-0.dll',
+   'BINARY'),
+  ('libffi-8.dll',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\DLLs\\libffi-8.dll',
+   'BINARY'),
+  ('VCRUNTIME140_1.dll',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\VCRUNTIME140_1.dll',
+   'BINARY'),
+  ('ucrtbase.dll',
+   'C:\\Program Files\\Java\\jdk-18.0.2.1\\bin\\ucrtbase.dll',
+   'BINARY'),
+  ('api-ms-win-core-rtlsupport-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-rtlsupport-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-sysinfo-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-sysinfo-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-libraryloader-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-libraryloader-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-interlocked-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-interlocked-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processthreads-l1-1-1.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-processthreads-l1-1-1.dll',
+   'BINARY'),
+  ('api-ms-win-core-console-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-console-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-timezone-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-timezone-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-synch-l1-2-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-synch-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-handle-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-handle-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-memory-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-memory-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-errorhandling-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-errorhandling-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-string-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-string-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l2-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-file-l2-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-profile-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-profile-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processenvironment-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-processenvironment-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-localization-l1-2-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-localization-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-file-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-debug-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-debug-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-datetime-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-datetime-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processthreads-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-processthreads-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-util-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-util-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-heap-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-heap-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l1-2-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-file-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-namedpipe-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-namedpipe-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-synch-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Java\\jdk-18.0.2.1\\bin\\api-ms-win-core-synch-l1-1-0.dll',
+   'BINARY')],
+ [],
+ [],
+ [('certifi\\cacert.pem',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\certifi\\cacert.pem',
+   'DATA'),
+  ('certifi\\py.typed',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\certifi\\py.typed',
+   'DATA'),
+  ('base_library.zip',
+   'C:\\Users\\Neil Angelo\\OneDrive\\Documents\\UST\\4TH YEAR\\University of '
+   'Santo Tomas 1ST SEM SY 2024-2025\\IT 26210\\Activities\\Project Activity '
+   '3\\build\\Group2_ProjectAct3\\base_library.zip',
+   'DATA')],
+ [('enum',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\enum.py',
+   'PYMODULE'),
+  ('_weakrefset',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_weakrefset.py',
+   'PYMODULE'),
+  ('types',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\types.py',
+   'PYMODULE'),
+  ('locale',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\locale.py',
+   'PYMODULE'),
+  ('operator',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\operator.py',
+   'PYMODULE'),
+  ('genericpath',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\genericpath.py',
+   'PYMODULE'),
+  ('sre_parse',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sre_parse.py',
+   'PYMODULE'),
+  ('reprlib',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\reprlib.py',
+   'PYMODULE'),
+  ('io',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\io.py',
+   'PYMODULE'),
+  ('heapq',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\heapq.py',
+   'PYMODULE'),
+  ('keyword',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\keyword.py',
+   'PYMODULE'),
+  ('copyreg',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copyreg.py',
+   'PYMODULE'),
+  ('sre_compile',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sre_compile.py',
+   'PYMODULE'),
+  ('collections',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\collections\\__init__.py',
+   'PYMODULE'),
+  ('weakref',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\weakref.py',
+   'PYMODULE'),
+  ('sre_constants',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\sre_constants.py',
+   'PYMODULE'),
+  ('posixpath',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\posixpath.py',
+   'PYMODULE'),
+  ('re._parser',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_parser.py',
+   'PYMODULE'),
+  ('re._constants',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_constants.py',
+   'PYMODULE'),
+  ('re._compiler',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_compiler.py',
+   'PYMODULE'),
+  ('re._casefix',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\_casefix.py',
+   'PYMODULE'),
+  ('re',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\re\\__init__.py',
+   'PYMODULE'),
+  ('stat',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\stat.py',
+   'PYMODULE'),
+  ('linecache',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\linecache.py',
+   'PYMODULE'),
+  ('functools',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\functools.py',
+   'PYMODULE'),
+  ('traceback',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\traceback.py',
+   'PYMODULE'),
+  ('_collections_abc',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\_collections_abc.py',
+   'PYMODULE'),
+  ('warnings',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\warnings.py',
+   'PYMODULE'),
+  ('codecs',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\codecs.py',
+   'PYMODULE'),
+  ('abc',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\abc.py',
+   'PYMODULE'),
+  ('os',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\os.py',
+   'PYMODULE'),
+  ('encodings.zlib_codec',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\zlib_codec.py',
+   'PYMODULE'),
+  ('encodings.uu_codec',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\uu_codec.py',
+   'PYMODULE'),
+  ('encodings.utf_8_sig',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\utf_8_sig.py',
+   'PYMODULE'),
+  ('encodings.utf_8',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\utf_8.py',
+   'PYMODULE'),
+  ('encodings.utf_7',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\utf_7.py',
+   'PYMODULE'),
+  ('encodings.utf_32_le',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\utf_32_le.py',
+   'PYMODULE'),
+  ('encodings.utf_32_be',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\utf_32_be.py',
+   'PYMODULE'),
+  ('encodings.utf_32',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\utf_32.py',
+   'PYMODULE'),
+  ('encodings.utf_16_le',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\utf_16_le.py',
+   'PYMODULE'),
+  ('encodings.utf_16_be',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\utf_16_be.py',
+   'PYMODULE'),
+  ('encodings.utf_16',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\utf_16.py',
+   'PYMODULE'),
+  ('encodings.unicode_escape',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\unicode_escape.py',
+   'PYMODULE'),
+  ('encodings.undefined',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\undefined.py',
+   'PYMODULE'),
+  ('encodings.tis_620',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\tis_620.py',
+   'PYMODULE'),
+  ('encodings.shift_jisx0213',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\shift_jisx0213.py',
+   'PYMODULE'),
+  ('encodings.shift_jis_2004',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\shift_jis_2004.py',
+   'PYMODULE'),
+  ('encodings.shift_jis',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\shift_jis.py',
+   'PYMODULE'),
+  ('encodings.rot_13',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\rot_13.py',
+   'PYMODULE'),
+  ('encodings.raw_unicode_escape',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\raw_unicode_escape.py',
+   'PYMODULE'),
+  ('encodings.quopri_codec',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\quopri_codec.py',
+   'PYMODULE'),
+  ('encodings.punycode',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\punycode.py',
+   'PYMODULE'),
+  ('encodings.ptcp154',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\ptcp154.py',
+   'PYMODULE'),
+  ('encodings.palmos',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\palmos.py',
+   'PYMODULE'),
+  ('encodings.oem',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\oem.py',
+   'PYMODULE'),
+  ('encodings.mbcs',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\mbcs.py',
+   'PYMODULE'),
+  ('encodings.mac_turkish',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\mac_turkish.py',
+   'PYMODULE'),
+  ('encodings.mac_romanian',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\mac_romanian.py',
+   'PYMODULE'),
+  ('encodings.mac_roman',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\mac_roman.py',
+   'PYMODULE'),
+  ('encodings.mac_latin2',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\mac_latin2.py',
+   'PYMODULE'),
+  ('encodings.mac_iceland',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\mac_iceland.py',
+   'PYMODULE'),
+  ('encodings.mac_greek',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\mac_greek.py',
+   'PYMODULE'),
+  ('encodings.mac_farsi',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\mac_farsi.py',
+   'PYMODULE'),
+  ('encodings.mac_cyrillic',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\mac_cyrillic.py',
+   'PYMODULE'),
+  ('encodings.mac_croatian',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\mac_croatian.py',
+   'PYMODULE'),
+  ('encodings.mac_arabic',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\mac_arabic.py',
+   'PYMODULE'),
+  ('encodings.latin_1',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\latin_1.py',
+   'PYMODULE'),
+  ('encodings.kz1048',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\kz1048.py',
+   'PYMODULE'),
+  ('encodings.koi8_u',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\koi8_u.py',
+   'PYMODULE'),
+  ('encodings.koi8_t',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\koi8_t.py',
+   'PYMODULE'),
+  ('encodings.koi8_r',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\koi8_r.py',
+   'PYMODULE'),
+  ('encodings.johab',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\johab.py',
+   'PYMODULE'),
+  ('encodings.iso8859_9',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso8859_9.py',
+   'PYMODULE'),
+  ('encodings.iso8859_8',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso8859_8.py',
+   'PYMODULE'),
+  ('encodings.iso8859_7',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso8859_7.py',
+   'PYMODULE'),
+  ('encodings.iso8859_6',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso8859_6.py',
+   'PYMODULE'),
+  ('encodings.iso8859_5',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso8859_5.py',
+   'PYMODULE'),
+  ('encodings.iso8859_4',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso8859_4.py',
+   'PYMODULE'),
+  ('encodings.iso8859_3',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso8859_3.py',
+   'PYMODULE'),
+  ('encodings.iso8859_2',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso8859_2.py',
+   'PYMODULE'),
+  ('encodings.iso8859_16',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso8859_16.py',
+   'PYMODULE'),
+  ('encodings.iso8859_15',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso8859_15.py',
+   'PYMODULE'),
+  ('encodings.iso8859_14',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso8859_14.py',
+   'PYMODULE'),
+  ('encodings.iso8859_13',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso8859_13.py',
+   'PYMODULE'),
+  ('encodings.iso8859_11',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso8859_11.py',
+   'PYMODULE'),
+  ('encodings.iso8859_10',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso8859_10.py',
+   'PYMODULE'),
+  ('encodings.iso8859_1',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso8859_1.py',
+   'PYMODULE'),
+  ('encodings.iso2022_kr',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso2022_kr.py',
+   'PYMODULE'),
+  ('encodings.iso2022_jp_ext',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso2022_jp_ext.py',
+   'PYMODULE'),
+  ('encodings.iso2022_jp_3',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso2022_jp_3.py',
+   'PYMODULE'),
+  ('encodings.iso2022_jp_2004',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso2022_jp_2004.py',
+   'PYMODULE'),
+  ('encodings.iso2022_jp_2',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso2022_jp_2.py',
+   'PYMODULE'),
+  ('encodings.iso2022_jp_1',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso2022_jp_1.py',
+   'PYMODULE'),
+  ('encodings.iso2022_jp',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\iso2022_jp.py',
+   'PYMODULE'),
+  ('encodings.idna',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\idna.py',
+   'PYMODULE'),
+  ('encodings.hz',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\hz.py',
+   'PYMODULE'),
+  ('encodings.hp_roman8',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\hp_roman8.py',
+   'PYMODULE'),
+  ('encodings.hex_codec',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\hex_codec.py',
+   'PYMODULE'),
+  ('encodings.gbk',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\gbk.py',
+   'PYMODULE'),
+  ('encodings.gb2312',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\gb2312.py',
+   'PYMODULE'),
+  ('encodings.gb18030',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\gb18030.py',
+   'PYMODULE'),
+  ('encodings.euc_kr',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\euc_kr.py',
+   'PYMODULE'),
+  ('encodings.euc_jp',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\euc_jp.py',
+   'PYMODULE'),
+  ('encodings.euc_jisx0213',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\euc_jisx0213.py',
+   'PYMODULE'),
+  ('encodings.euc_jis_2004',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\euc_jis_2004.py',
+   'PYMODULE'),
+  ('encodings.cp950',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp950.py',
+   'PYMODULE'),
+  ('encodings.cp949',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp949.py',
+   'PYMODULE'),
+  ('encodings.cp932',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp932.py',
+   'PYMODULE'),
+  ('encodings.cp875',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp875.py',
+   'PYMODULE'),
+  ('encodings.cp874',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp874.py',
+   'PYMODULE'),
+  ('encodings.cp869',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp869.py',
+   'PYMODULE'),
+  ('encodings.cp866',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp866.py',
+   'PYMODULE'),
+  ('encodings.cp865',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp865.py',
+   'PYMODULE'),
+  ('encodings.cp864',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp864.py',
+   'PYMODULE'),
+  ('encodings.cp863',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp863.py',
+   'PYMODULE'),
+  ('encodings.cp862',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp862.py',
+   'PYMODULE'),
+  ('encodings.cp861',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp861.py',
+   'PYMODULE'),
+  ('encodings.cp860',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp860.py',
+   'PYMODULE'),
+  ('encodings.cp858',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp858.py',
+   'PYMODULE'),
+  ('encodings.cp857',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp857.py',
+   'PYMODULE'),
+  ('encodings.cp856',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp856.py',
+   'PYMODULE'),
+  ('encodings.cp855',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp855.py',
+   'PYMODULE'),
+  ('encodings.cp852',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp852.py',
+   'PYMODULE'),
+  ('encodings.cp850',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp850.py',
+   'PYMODULE'),
+  ('encodings.cp775',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp775.py',
+   'PYMODULE'),
+  ('encodings.cp737',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp737.py',
+   'PYMODULE'),
+  ('encodings.cp720',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp720.py',
+   'PYMODULE'),
+  ('encodings.cp500',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp500.py',
+   'PYMODULE'),
+  ('encodings.cp437',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp437.py',
+   'PYMODULE'),
+  ('encodings.cp424',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp424.py',
+   'PYMODULE'),
+  ('encodings.cp273',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp273.py',
+   'PYMODULE'),
+  ('encodings.cp1258',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp1258.py',
+   'PYMODULE'),
+  ('encodings.cp1257',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp1257.py',
+   'PYMODULE'),
+  ('encodings.cp1256',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp1256.py',
+   'PYMODULE'),
+  ('encodings.cp1255',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp1255.py',
+   'PYMODULE'),
+  ('encodings.cp1254',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp1254.py',
+   'PYMODULE'),
+  ('encodings.cp1253',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp1253.py',
+   'PYMODULE'),
+  ('encodings.cp1252',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp1252.py',
+   'PYMODULE'),
+  ('encodings.cp1251',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp1251.py',
+   'PYMODULE'),
+  ('encodings.cp1250',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp1250.py',
+   'PYMODULE'),
+  ('encodings.cp1140',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp1140.py',
+   'PYMODULE'),
+  ('encodings.cp1125',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp1125.py',
+   'PYMODULE'),
+  ('encodings.cp1026',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp1026.py',
+   'PYMODULE'),
+  ('encodings.cp1006',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp1006.py',
+   'PYMODULE'),
+  ('encodings.cp037',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp037.py',
+   'PYMODULE'),
+  ('encodings.charmap',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\charmap.py',
+   'PYMODULE'),
+  ('encodings.bz2_codec',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\bz2_codec.py',
+   'PYMODULE'),
+  ('encodings.big5hkscs',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\big5hkscs.py',
+   'PYMODULE'),
+  ('encodings.big5',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\big5.py',
+   'PYMODULE'),
+  ('encodings.base64_codec',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\base64_codec.py',
+   'PYMODULE'),
+  ('encodings.ascii',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\ascii.py',
+   'PYMODULE'),
+  ('encodings.aliases',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\aliases.py',
+   'PYMODULE'),
+  ('encodings',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\__init__.py',
+   'PYMODULE'),
+  ('ntpath',
+   'C:\\Users\\Neil '
+   'Angelo\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\ntpath.py',
+   'PYMODULE')])
